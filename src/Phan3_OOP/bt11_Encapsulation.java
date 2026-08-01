@@ -1,10 +1,10 @@
 package Phan3_OOP;
 
 /**
- * 💻 Student:
+ * Student:
  * private fields
  * getter/setter
- * 🔥 Nâng cao:
+ * Nâng cao:
  * check age > 0 khi set
  */
 
